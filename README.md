@@ -1,74 +1,86 @@
-## Hi there 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-v2.png">
+  <img src="./assets/hero-v2.png" width="100%" alt="accelerate · 感知世界，自主飞行。四旋翼无人机与激光雷达点云概念插画。">
+</picture>
 
-<!--
-**Accelerate11/Accelerate11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div align="center">
-
-# 👋 Hi, I'm accelerate
-
-
-## 👨‍💻 About Me
-
-- 🤖 **Robotics & Embedded Systems Developer**
-- 🔭 Currently working on: **autonomous systems / drone / robotics projects**
-- 🌱 Learning: **ROS2, NVIDIA Jetson, PX4/APM development**
-- 💬 Ask me about: **ROS, C++, Python, Linux embedded systems**
-- 📫 Email: **3062811267@qq.com**
-
----
-
-## 🛠️ Tech Stack
-
-### 🤖 Robotics & Frameworks
-<div>
-  <img src="https://img.shields.io/badge/-ROS-22314E?style=flat-square&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/-ROS2-22314E?style=flat-square&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Gazebo-000000?style=flat-square&logo=gazebo&logoColor=white" />
-  <img src="https://img.shields.io/badge/-RViz-22314E?style=flat-square&logo=ros&logoColor=white" />
-</div>
-
-### 💻 Programming Languages
-<div>
-  <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</div>
-
-### 🐧 Operating Systems
-<div>
-  <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
-</div>
-
-### 🚀 Hardware & Platforms
-<div>
-  <img src="https://img.shields.io/badge/-NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/-NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white" />
-</div>
-
-### ✈️ Flight Controllers
-<div>
-  <img src="https://img.shields.io/badge/-APM%20飞控-FF6B00?style=flat-square&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PX4-00A8E8?style=flat-square&logo=px4&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MAVLink-00C853?style=flat-square&logo=share&logoColor=white" />
-</div>
-
-
----
-
-
-<p align="center">
-  <i>🤝 Open to collaboration on robotics and autonomous systems projects!</i>
+<p align="right">
+  <a href="#about">关于我</a> &nbsp; / &nbsp;
+  <a href="#projects">代表项目</a> &nbsp; / &nbsp;
+  <a href="#contact">联系交流 ↗</a>
 </p>
+
+我是 **accelerate**，关注 **无人机自主系统、机器人感知与嵌入式开发**。从雷达点云、可靠建图到飞控通信与任务执行，我喜欢把算法接到真实硬件上，记录调试过程，也把经验整理成可以复用的代码与文档。
+
+*Building aerial robots, from perception to flight.*
+
+<a name="about"></a>
+
+## 关于我
+
+- **工程实践** · 在 CUADC 多旋翼无人机侦察与救援项目中，积累系统集成、备赛与实机调试经验。
+- **当前关注** · ROS 2 感知链路、LiDAR–IMU 建图、ArduPilot 接入，以及机器人实验数据工具。
+- **开源记录** · 分享源码、部署步骤和验证记录，让后续开发有据可查。
+
+**常用技术** &nbsp; `C++` · `Python` · `ROS / ROS 2` · `Linux` · `MAVLink`<br>
+**硬件与工具** &nbsp; `NVIDIA Jetson` · `Livox MID360` · `ArduPilot` · `Gazebo` · `RViz`
+
+<a name="projects"></a>
+
+## 代表项目
+
+### 01 / [2026 CUADC ↗](https://github.com/Accelerate11/2026CUADC)
+**从备赛日志到实机任务。**
+
+哈尔滨工业大学多旋翼无人机侦察与救援项目的技术记录，整理技术路线、任务代码与调试经验，为后续队伍保留可追溯的工程资料。
+
+**2026 赛季团队成绩** · 北部赛区冠军；国赛一机组、二机组均获国一，团体第四（国三）。
+
+`无人机系统集成` · `任务执行` · `实机调试` · `技术传承`
+
+---
+
+### 02 / [AeroHalo360 ↗](https://github.com/Accelerate11/AeroHalo360)
+**让飞控读懂雷达周围的障碍物。**
+
+把 Livox MID360 点云转换为 **72 个水平扇区距离**，通过 MAVLink 接入 ArduPilot，连接 ROS 2 感知与飞控近距感知链路。
+
+`ROS 2` · `Livox MID360` · `MAVLink` · `ArduPilot`
+
+**Alpha** · 已完成台架链路与初步实飞验证，更多工况的量化测试仍在推进。
+
+---
+
+### 03 / [MID360 Reliable Mapper ↗](https://github.com/Accelerate11/MID360-Reliable-Mapper)
+**为导航准备更可信的地图输入。**
+
+基于 **FAST-LIO2 + 点云质量门控**，减少异常观测对地图的污染，同时输出三维点云地图与二维占据栅格，并提供 Jetson Orin Nano 部署说明。
+
+`ROS 2` · `FAST-LIO2` · `LiDAR–IMU` · `3D / 2D Mapping`
+
+聚焦建图前端与数据质量，完整导航闭环仍需结合下游系统实现。
+
+---
+
+### 04 / [LabScope ↗](https://github.com/Accelerate11/LabScope)
+**把机器人实验数据放到同一条时间线上。**
+
+面向 ROS 2 的本地实验工作站，支持点云与图像可视化、MCAP 录制回放，以及 AI 辅助分析。已发布 Windows / Linux **公开 Beta**。
+
+`TypeScript` · `Electron` · `ROS 2` · `MCAP`
+
+<br>
+
+**长期探索 · [OpenAerial ↗](https://github.com/Accelerate11/OpenAerial)**<br>
+面向开放空中智能平台，逐步整理机械设计、系统集成、仿真与部署资料。当前处于规划与文档框架阶段。
+
+<a name="contact"></a>
+
+## 联系交流
+
+欢迎交流无人机、机器人感知、嵌入式开发与开源工程，也欢迎反馈项目使用中的问题。
+
+**[邮件联系 ↗](mailto:3062811267@qq.com)** &nbsp; · &nbsp; **[浏览全部仓库 ↗](https://github.com/Accelerate11?tab=repositories)**
+
+---
+
+<p align="center"><sub>accelerate · 从点云到地图，从代码到飞行。</sub></p>
