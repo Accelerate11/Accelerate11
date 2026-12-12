@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-v2.png">
-  <img src="./assets/hero-v2.png" width="100%" alt="accelerate · 感知世界，自主飞行。四旋翼无人机与激光雷达点云概念插画。">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/hero-mobile-v2.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-v2.png">
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-flight.svg">
+  <img src="./assets/hero-flight.svg" width="100%" alt="accelerate · 感知世界，自主飞行。四旋翼无人机悬停在激光雷达点云上方。">
 </picture>
 
 <p align="right">
